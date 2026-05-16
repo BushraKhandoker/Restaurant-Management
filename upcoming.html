@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Upcoming Events - The Silver Platter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+  <body class="background">
+    <nav>
+      <div class="flex justify-evenly p-6">
+        <div class="flex items-center gap-3">
+          <img
+            src="assets/silverplatterlogo.png"
+            alt="Logo"
+            class="h-14 w-auto drop-shadow-lg"
+          />
+          <div>
+            <p class="text-white text-2xl font-bold tracking-wider italic">
+              The Silver Platter
+            </p>
+            <p
+              class="text-white text-[10px] opacity-70 text-center uppercase tracking-widest"
+            >
+              Est. 2024
+            </p>
+          </div>
+        </div>
+        <div class="text-white">
+          <a href="./index.php" class="hover:underline mr-4">Back to Home</a>
+        </div>
+      </div>
+    </nav>
+    <hr class="border-white" />
+
+    <div class="text-white">
+      <ul class="flex justify-evenly px-60 m-10 font-bold">
+        <li class="hover:underline hover:cursor-pointer">
+          <a href="./index.php" class="hover:underline">Home</a>
+        </li>
+        <li class="hover:underline hover:cursor-pointer">
+          <a href="./location.html" target="_main">Location</a>
+        </li>
+        <li class="hover:underline hover:cursor-pointer">About</li>
+        <li class="hover:underline hover:cursor-pointer">Blog</li>
+        <li class="hover:underline hover:cursor-pointer">
+          <a href="./contact.php" target="_main">Contact</a>
+        </li>
+        <li class="hover:underline hover:cursor-pointer">
+          <a href="./reservation.php">Reservation</a>
+        </li>
+      </ul>
+    </div>
+    <hr class="border-white" />
+
+    <!-- Main Content -->
+    <div class="text-white text-center py-16">
+      <p class="extra text-6xl italic font-bold">Coming Soon</p>
+      <p class="extra text-4xl pt-4 tracking-widest uppercase opacity-80">
+        Exciting Events & Launches
+      </p>
+    </div>
+
+    <!-- Events Section -->
+    <div class="bg-gray-600 h-auto m-10 mx-20 p-8 rounded-lg">
+      <h2 class="text-white text-3xl font-bold mb-8 text-center">
+        Upcoming Events
+      </h2>
+
+      <!-- Event Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Event 1 -->
+        <div
+          class="bg-gray-700 p-6 rounded-lg border-2 border-[#baa383] hover:shadow-xl transition-shadow"
+        >
+          <div
+            class="text-[#baa383] text-sm font-bold mb-2 uppercase tracking-wider"
+          >
+            Featured Event
+          </div>
+          <h3 class="text-2xl font-bold mb-3">Valentine's Special Dinner</h3>
+          <p class="text-gray-300 mb-4">
+            Join us for an unforgettable evening with our exclusive romantic
+            menu, fine wines, and live music.
+          </p>
+          <div class="text-sm mb-3">
+            <p class="mb-2"><strong>Date:</strong> February 14, 2026</p>
+            <p class="mb-2"><strong>Time:</strong> 6:00 PM - 11:00 PM</p>
+            <p><strong>Venue:</strong> Main Dining Hall</p>
+          </div>
+          <button
+            class="bg-[#baa383] text-white px-4 py-2 rounded hover:bg-[#9a8a63] transition-colors w-full font-bold"
+          >
+            Reserve Now
+          </button>
+        </div>
+
+        <!-- Event 2 -->
+        <div
+          class="bg-gray-700 p-6 rounded-lg border-2 border-[#baa383] hover:shadow-xl transition-shadow"
+        >
+          <div
+            class="text-[#baa383] text-sm font-bold mb-2 uppercase tracking-wider"
+          >
+            New Experience
+          </div>
+          <h3 class="text-2xl font-bold mb-3">Chef's Tasting Menu</h3>
+          <p class="text-gray-300 mb-4">
+            Experience a curated 7-course journey through our chef's signature
+            dishes with wine pairings.
+          </p>
+          <div class="text-sm mb-3">
+            <p class="mb-2"><strong>Date:</strong> February 21, 2026</p>
+            <p class="mb-2"><strong>Time:</strong> 7:00 PM - 10:00 PM</p>
+            <p><strong>Venue:</strong> Private Dining Room</p>
+          </div>
+          <button
+            class="bg-[#baa383] text-white px-4 py-2 rounded hover:bg-[#9a8a63] transition-colors w-full font-bold"
+          >
+            Reserve Now
+          </button>
+        </div>
+
+        <!-- Event 3 -->
+        <div
+          class="bg-gray-700 p-6 rounded-lg border-2 border-[#baa383] hover:shadow-xl transition-shadow"
+        >
+          <div
+            class="text-[#baa383] text-sm font-bold mb-2 uppercase tracking-wider"
+          >
+            Grand Opening
+          </div>
+          <h3 class="text-2xl font-bold mb-3">New Location Launch</h3>
+          <p class="text-gray-300 mb-4">
+            Celebrate the grand opening of our new outlet with special discounts
+            and exclusive menu items.
+          </p>
+          <div class="text-sm mb-3">
+            <p class="mb-2"><strong>Date:</strong> March 5, 2026</p>
+            <p class="mb-2"><strong>Time:</strong> 11:00 AM - 10:00 PM</p>
+            <p><strong>Venue:</strong> Downtown District</p>
+          </div>
+          <button
+            class="bg-[#baa383] text-white px-4 py-2 rounded hover:bg-[#9a8a63] transition-colors w-full font-bold"
+          >
+            Learn More
+          </button>
+        </div>
+
+        <!-- Event 4 -->
+        <div
+          class="bg-gray-700 p-6 rounded-lg border-2 border-[#baa383] hover:shadow-xl transition-shadow"
+        >
+          <div
+            class="text-[#baa383] text-sm font-bold mb-2 uppercase tracking-wider"
+          >
+            Seasonal Special
+          </div>
+          <h3 class="text-2xl font-bold mb-3">Spring Festival Celebration</h3>
+          <p class="text-gray-300 mb-4">
+            Join our celebration featuring seasonal delicacies, live
+            performances, and family entertainment.
+          </p>
+          <div class="text-sm mb-3">
+            <p class="mb-2"><strong>Date:</strong> March 15-17, 2026</p>
+            <p class="mb-2"><strong>Time:</strong> 12:00 PM - 11:00 PM</p>
+            <p><strong>Venue:</strong> All Outlets</p>
+          </div>
+          <button
+            class="bg-[#baa383] text-white px-4 py-2 rounded hover:bg-[#9a8a63] transition-colors w-full font-bold"
+          >
+            Get Tickets
+          </button>
+        </div>
+
+        <!-- Event 5 -->
+        <div
+          class="bg-gray-700 p-6 rounded-lg border-2 border-[#baa383] hover:shadow-xl transition-shadow"
+        >
+          <div
+            class="text-[#baa383] text-sm font-bold mb-2 uppercase tracking-wider"
+          >
+            Culinary Class
+          </div>
+          <h3 class="text-2xl font-bold mb-3">Cooking Workshop Series</h3>
+          <p class="text-gray-300 mb-4">
+            Learn from our expert chefs in exclusive cooking sessions covering
+            various cuisines and techniques.
+          </p>
+          <div class="text-sm mb-3">
+            <p class="mb-2"><strong>Date:</strong> Every Saturday</p>
+            <p class="mb-2"><strong>Time:</strong> 3:00 PM - 5:00 PM</p>
+            <p><strong>Venue:</strong> Kitchen Studio</p>
+          </div>
+          <button
+            class="bg-[#baa383] text-white px-4 py-2 rounded hover:bg-[#9a8a63] transition-colors w-full font-bold"
+          >
+            Enroll Now
+          </button>
+        </div>
+
+        <!-- Event 6 -->
+        <div
+          class="bg-gray-700 p-6 rounded-lg border-2 border-[#baa383] hover:shadow-xl transition-shadow"
+        >
+          <div
+            class="text-[#baa383] text-sm font-bold mb-2 uppercase tracking-wider"
+          >
+            Member Exclusive
+          </div>
+          <h3 class="text-2xl font-bold mb-3">VIP Loyalty Program</h3>
+          <p class="text-gray-300 mb-4">
+            Exclusive membership program with special perks, early access to
+            events, and personalized dining experiences.
+          </p>
+          <div class="text-sm mb-3">
+            <p class="mb-2"><strong>Launch Date:</strong> February 2026</p>
+            <p class="mb-2">
+              <strong>Benefits:</strong> 20% off, Priority Booking
+            </p>
+            <p><strong>Membership:</strong> Annual</p>
+          </div>
+          <button
+            class="bg-[#baa383] text-white px-4 py-2 rounded hover:bg-[#9a8a63] transition-colors w-full font-bold"
+          >
+            Join Now
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Newsletter Section -->
+    <div
+      class="bg-gray-700 h-auto m-10 mx-20 p-8 rounded-lg border-2 border-[#baa383]"
+    >
+      <h3 class="text-white text-2xl font-bold mb-4 text-center">
+        Stay Updated
+      </h3>
+      <p class="text-gray-300 text-center mb-6">
+        Subscribe to our newsletter to get notifications about upcoming events
+        and special announcements.
+      </p>
+      <div class="flex justify-center gap-3">
+        <input
+          type="email"
+          placeholder="Enter your email..."
+          class="px-4 py-3 rounded-lg w-80 text-gray-800 focus:outline-none focus:ring-2 focus:ring-[#baa383]"
+        />
+        <button
+          class="bg-[#baa383] text-white px-8 py-3 rounded-lg hover:bg-[#9a8a63] transition-colors font-bold"
+        >
+          Subscribe
+        </button>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="bg-black h-auto m-10">
+      <div class="">
+        <img
+          src="./assets/logo.png"
+          alt="logo"
+          class="block mx-auto pt-4 border-1 rounded-full"
+        />
+      </div>
+      <p class="extra text-white text-center text-2xl pt-2 italic font-bold">
+        Experience dining like never before at The Silver Platter
+      </p>
+      <pre class="extra text-white text-center text-xl italic">
+    Elegant. Refined. Unforgettable.
+    </pre
+      >
+      <p class="text-white text-center text-sm opacity-70 pb-4">
+        © 2024 The Silver Platter. All rights reserved.
+      </p>
+    </div>
+  </body>
+</html>

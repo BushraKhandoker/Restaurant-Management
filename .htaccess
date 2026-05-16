@@ -1,0 +1,6 @@
+# Allow PHP to execute in HTML files
+AddHandler application/x-httpd-php .html .htm
+
+# Alternative: If above doesn't work, uncomment below
+# AddType application/x-httpd-php .html .htm
+

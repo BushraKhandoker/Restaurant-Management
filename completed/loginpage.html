@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Page</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body class="login bg-gray-900 min-h-screen flex items-center justify-center">
+    <div class="bg-black h-auto w-100 mx-auto rounded-xl flex flex-col">
+      <div class="flex items-center justify-center p-6">
+        <div class="w-full text-white">
+          <h1 class="extra text-xl text-white font-semibold text-center pb-3">
+            Login
+          </h1>
+
+          <!-- Tabs -->
+          <div class="flex bg-gray-800 rounded-full p-1 mb-6">
+            <button class="w-1/2 py-2 rounded-full text-white font-medium">
+              <a href="./singuppage.html">SIGN UP</a>
+            </button>
+            <button
+              class="w-1/2 py-2 rounded-full bg-purple-600 text-gray-400 font-medium"
+            >
+              LOG IN
+            </button>
+          </div>
+          <!-- Login Form -->
+          <form method="POST" action="login.php">
+            <!-- User Name (Optional, for display only) -->
+            <label class="text-sm text-gray-300">User Name</label>
+            <input
+              type="text"
+              name="name"
+              placeholder="Enter Name"
+              class="w-full bg-transparent border border-gray-600 rounded-xl py-3 px-4 mb-2 hover:cursor-pointer"
+            />
+
+            <!-- Email -->
+            <label class="text-sm text-gray-300">Email (Login)</label>
+            <input
+              type="email"
+              name="email"
+              placeholder="Enter Email"
+              required
+              class="w-full bg-transparent border border-gray-600 rounded-xl py-2 px-4 mb-2 hover:cursor-pointer"
+            />
+
+            <!-- Password -->
+            <label class="text-sm text-gray-300">Password</label>
+            <input
+              type="password"
+              name="password"
+              placeholder="********"
+              required
+              class="w-full bg-transparent border border-gray-600 rounded-xl py-3 mb-4 px-4 hover:cursor-pointer"
+            />
+
+            <!-- Login Button -->
+            <button
+              type="submit"
+              name="login"
+              class="w-full py-3 bg-green-500 text-black font-semibold rounded-xl hover:bg-green-400 hover:cursor-pointer"
+            >
+              Login
+            </button>
+          </form>
+
+          <!-- Signup Link -->
+          <div class="m-2 text-center text-sm text-gray-300">
+            If you did not sign up then
+            <a href="./singuppage.html" class="text-blue-400 underline"
+              >Signup</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

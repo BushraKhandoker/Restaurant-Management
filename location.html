@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Location - The Silver Platter</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <body class="location">
+    <nav>
+      <div class="flex justify-evenly p-6">
+        <!-- <div class="text-white">Menu</div> -->
+        <div class="flex items-center gap-2">
+          <img
+            src="assets/silverplatterlogo.png"
+            alt="Logo"
+            class="h-10 w-auto"
+          />
+          <p class="text-white text-xl font-bold">The Silver Platter</p>
+        </div>
+        <div
+          class="text-white border-2 border-white h-10 w-30 text-center pt-1 rounded-full hover:cursor-pointer hover:text-black hover:bg-white"
+        >
+          <a href="./login.html">Login</a>
+        </div>
+      </div>
+    </nav>
+    <hr class="border-white" />
+    <div class="text-white">
+      <ul class="flex justify-evenly px-60 m-10 font-bold">
+        <li class="hover:underline hover:cursor-pointer">
+          <a href="./index.html">Home</a>
+        </li>
+        <li class="hover:underline hover:cursor-pointer">
+          <a href="./location.html" target="_main">Location</a>
+        </li>
+        <li class="hover:underline hover:cursor-pointer">Private Dining</li>
+        <li class="hover:underline hover:cursor-pointer">About</li>
+        <li class="hover:underline hover:cursor-pointer">Blog</li>
+        <li class="hover:underline hover:cursor-pointer">
+          <a href="./contact.html" target="_main">Contact</a>
+        </li>
+        <li class="hover:underline hover:cursor-pointer">
+          <a href="./reservation.html">Reservation </a>
+        </li>
+      </ul>
+    </div>
+    <hr class="border-white" />
+    <div class="bg-black h-130 m-10 flex gap-6">
+      <div class="m-6">
+        <p class="extra text-white text-4xl">Story behind The Silver Platter</p>
+        <p class="extra text-white">
+          Our restaurant was built on the idea of combining great taste with
+        </p>
+        <p class="extra text-white">
+          modern convenience. To enhance the way we serve our customers,
+        </p>
+
+        <p class="extra text-white">
+          we developed an online management system that simplifies ordering,
+        </p>
+        <p class="extra text-white">
+          improves service flow and ensures a smooth and reliable dining
+          experience.
+        </p>
+
+        <p class="extra text-white">
+          With this platform, we bring together quality food,efficiency and
+        </p>
+        <p class="extra text-white">comfort all in one place.</p>
+        <div class="box1 grid grid-cols-2 justify-evenly text-white py-10">
+          <div class="box2 flex flex-col justify-evenly">
+            <div class="border-b w-50 h-15 mb-6">
+              <p class="extra text-xl text-[#baa383]">Address</p>
+              <p class="extra text-l text-[#baa383]">
+                <i class="fa-solid fa-location-crosshairs text-xl"></i>H-23,
+                Road-12, Sector-12
+              </p>
+            </div>
+          </div>
+          <div class="border-b w-40 h-15 mb-6">
+            <p class="extra text-xl text-[#baa383]">Phone Number</p>
+            <p class="extra text-[#baa383]">
+              <i class="fa-solid fa-phone text-xl"></i>1234567890
+            </p>
+          </div>
+          <div class="border-b w-50 h-15">
+            <p class="extra text-[#baa383] text-xl">Email</p>
+            <p class="extra text-[#baa383] text-l">
+              <i class="fa-solid fa-message text-xl"></i>restaurant@gmail.com
+            </p>
+          </div>
+          <div class="border-b w-50 h-15">
+            <p class="extra text-xl text-[#baa383]">Follow us on</p>
+            <div class="flex justify-evenly text-2xl text-[#baa383]">
+              <i class="fa-brands fa-square-twitter text-[#baa383]"></i>
+              <i class="fa-brands fa-facebook text-[#baa383]"></i>
+              <i class="fa-brands fa-instagram text-[#baa383]"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="timing relative w-80 ml-40 m-4 h-120 m-6 border-2 border-gray-400 rounded-full hover:scale-105 flex flex-col justify-center items-center text-white"
+      >
+        <h2 class="text-2xl font-semibold mb-6">OPENING HOURS</h2>
+        <div class="extra space-y-3 text-lg font-medium">
+          <ol>
+            <li>MONDAY 11:30 — 22:00</li>
+            <li>TUESDAY 11:30 — 22:00</li>
+            <li>WEDNESDAY 11:30 — 22:00</li>
+            <li>THURSDAY 11:30 — 22:00</li>
+            <li>FRIDAY 11:30 — 22:30</li>
+            <li>SATURDAY 11:30 — 22:30</li>
+            <li>SUNDAY 11:30 — 22:30</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

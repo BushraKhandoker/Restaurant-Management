@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reservation</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="Reservation">
+    <nav>
+      <div class="flex justify-evenly p-6">
+        <div class="text-white">Menu</div>
+        <div>
+          <p class="text-white text-center">Resturant Name</p>
+          <p class="text-white text-center">Establish date</p>
+        </div>
+        <div
+          class="text-white border-2 border-white h-10 w-30 text-center pt-1 rounded-full hover:bg-white hover:text-black"
+        >
+          <a href="./login.html">Login</a>
+        </div>
+      </div>
+    </nav>
+    <hr class="border-white" />
+    <div class="text-white">
+      <ul class="flex justify-evenly px-60 m-10 font-bold">
+        <li class="hover:underline hover:cursor-pointer">Home</li>
+        <li class="hover:underline hover:cursor-pointer">Location</li>
+        <li class="hover:underline hover:cursor-pointer">Private Dining</li>
+        <li class="hover:underline hover:cursor-pointer">About</li>
+        <li class="hover:underline hover:cursor-pointer">Blog</li>
+        <li class="hover:underline hover:cursor-pointer">
+          <a href="./contact.html" target="_main">Contact</a>
+        </li>
+        <li class="hover:underline hover:cursor-pointer">
+          <a href="./reservation.html">Reservation </a>
+        </li>
+      </ul>
+    </div>
+    <hr class="border-white" />
+    <div class="text-white">
+      <p class="extra text-center text-7xl pt-4">ENJOY AN EXCEPTIONAL</p>
+      <p class="extra text-center text-5xl pb-10">JOURNY OF TASTE</p>
+    </div>
+    <div class="flex items-center px-90 pt-4">
+      <div class="w-40 h-0 border-1 border-white"></div>
+      <p class="text-white text-center">MAKE ONLINE RESERVATION</p>
+      <div class="w-40 h-0 border-1 border-white"></div>
+    </div>
+    <div class="bg-black h-150 m-10">
+      <p class="extra text-center text-white text-4xl pt-4">
+        Host Your Privat Event & Parties With Us
+      </p>
+      <p class="text-white text-center pt-2 text-xl">
+        Whether it's a Perties,Birthday Celebration,Private fuctions oe Award
+        Ceremony. We can accomodate your all events
+      </p>
+      <p class="text-4xl text-center text-white pt-2">
+        Enter information for reseervation
+      </p>
+      <div class="h-120 flex flex-col justify-evenly mx-70">
+        <div
+          class="w-150 h-80 border-white border-1 rounded-xl grid grid-cols-3 gap-3 p-6 justify-evenly"
+        >
+          <div class="">
+            <input
+              type="text"
+              name="name"
+              placeholder="Enter name"
+              class="text-white w-40 border-b text-center"
+            />
+          </div>
+          <div>
+            <input
+              type="text"
+              name="Email"
+              placeholder="Email Address"
+              class="text-white w-40 border-b text-center"
+            />
+          </div>
+          <div>
+            <input
+              type="text"
+              name="Phone"
+              placeholder="Phone Number"
+              class="text-white w-40 border-b text-center"
+            />
+          </div>
+          <div class="">
+            <input
+              type="text"
+              name="Person"
+              placeholder="Enter Total Person"
+              class="text-white w-40 border-b text-center"
+            />
+          </div>
+          <div class="">
+            <input
+              type="date"
+              name="date"
+              placeholder="hhh"
+              class="text-white w-40 border-b text-center"
+            />
+          </div>
+          <div class="">
+            <input
+              type="time"
+              name="time"
+              placeholder="time"
+              class="text-white w-40 border-b text-center"
+            />
+          </div>
+          <div>
+            <p class="text-white">Special requests</p>
+            <textarea
+              name="special order"
+              id=""
+              class="text-white border-b w-130"
+              placeholder="Enter requirements"
+              class="text-white text-center"
+            ></textarea>
+          </div>
+        </div>
+        <div>
+          <button
+            class="text-white bg-[#baa383] w-60 h-10 hover:scale-105 mx-50"
+          >
+            Make Reservation
+          </button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

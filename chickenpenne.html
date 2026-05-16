@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chicken Penne Pasta - The Silver Platter</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script>
+      function addToCart(productId) {
+        const preferences = document.getElementById("preference").value;
+        const quantity =
+          parseInt(document.getElementById("quantity").value) || 1;
+
+        if (quantity <= 0) {
+          alert("Please enter a valid quantity");
+          return;
+        }
+
+        fetch("api/add_to_cart.php", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/x-www-form-urlencoded",
+          },
+          body: `product_id=${productId}&quantity=${quantity}&preferences=${encodeURIComponent(preferences)}`,
+        })
+          .then((response) => response.json())
+          .then((data) => {
+            const messageDiv = document.getElementById("cart-message");
+            if (data.success) {
+              messageDiv.textContent = data.message;
+              messageDiv.classList.remove("hidden");
+              messageDiv.classList.remove("text-red-600");
+              messageDiv.classList.add("text-green-600");
+              setTimeout(() => {
+                messageDiv.classList.add("hidden");
+              }, 3000);
+            } else if (data.message.includes("login")) {
+              alert(
+                "Please login to add items to cart. Redirecting to login page...",
+              );
+              window.location.href = "login.html";
+            } else {
+              messageDiv.textContent = data.message;
+              messageDiv.classList.remove("hidden");
+              messageDiv.classList.remove("text-green-600");
+              messageDiv.classList.add("text-red-600");
+            }
+          })
+          .catch((error) => {
+            console.error("Error:", error);
+            alert("An error occurred. Please try again.");
+          });
+      }
+    </script>
+  </head>
+
+  <body class="Drinks">
+    <div class="bg-white h-100 m-20 flex rounded-full">
+      <div>
+        <img
+          src="./assets/pasta.jpg"
+          alt="Chicken Penne Pasta"
+          class="h-100 w-80 rounded-l-full"
+        />
+      </div>
+      <div>
+        <p class="text-3xl font-bold pl-3 pt-3">Chicken Penne Pasta</p>
+        <p class="pl-3 pt-3 text-l font-bold text-[#00a63e]">Price: 310 taka</p>
+        <p class="pl-3 pt-3 font-bold">Description:</p>
+        <p class="pl-3">
+          Penne pasta with chicken in creamy sauce, a perfect comfort food
+        </p>
+        <p class="pl-3 pt-3 font-bold">Ingredients:</p>
+        <p class="pl-3">
+          Penne Pasta, Chicken, Cream Sauce, Garlic, Cheese, Herbs
+        </p>
+        <div>
+          <p class="p-3">
+            If you want to customize your food. Provide your preference on the
+            box below
+          </p>
+          <textarea
+            id="preference"
+            name="preference"
+            class="w-150 h-20 border border-black rounded-lg ml-3"
+            placeholder="Write any food preference or special instructions here..."
+          ></textarea>
+        </div>
+        <div class="p-3 flex items-center gap-4">
+          <div>
+            <label class="font-bold mr-2">Quantity:</label>
+            <input
+              type="number"
+              id="quantity"
+              name="quantity"
+              min="1"
+              value="1"
+              class="w-20 border border-black rounded-lg p-2"
+            />
+          </div>
+          <div
+            class="border-1 rounder-full w-30 text-center hover:scale-105 hover:bg-blue-600 hover:text-white"
+          >
+            <button
+              onclick="addToCart(13)"
+              class="font-bold text-l cursor-pointer p-2"
+            >
+              Add to cart
+            </button>
+          </div>
+        </div>
+        <div
+          id="cart-message"
+          class="ml-3 mt-2 text-green-600 font-bold hidden"
+        ></div>
+      </div>
+    </div>
+  </body>
+</html>

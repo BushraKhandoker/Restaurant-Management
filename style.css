@@ -1,0 +1,83 @@
+.background {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6)),
+    url("./assets/background.jpg");
+  background-size: cover;
+}
+.extra {
+  font-family: "Cormorant Garamond", serif;
+}
+.forimg {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6)),
+    url("./assets/menu.jpg");
+  background-size: cover;
+}
+.Employee {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6)),
+    url("./assets/employee.jpg");
+  background-size: cover;
+}
+.fries {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6)),
+    url("./assets/fries.jpg");
+  background-size: cover;
+}
+.Reservation {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6)),
+    url("./assets/reservation.jpg");
+  background-size: cover;
+}
+.location {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6)),
+    url("./assets/location.jpg");
+  background-size: cover;
+}
+.timing {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6)),
+    url("./assets/timing.jpg");
+  background-size: cover;
+}
+.login {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6)),
+    url("./assets/login.jpg");
+  background-size: cover;
+}
+.alfredo {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6)),
+    url("./assets/alfredo.jpg");
+  background-size: cover;
+}
+.ovenbake {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6)),
+    url("./assets/ovenbaked.jpg");
+  background-size: cover;
+}
+.Plater1 {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6)),
+    url("./assets/plater1.png");
+  background-size: cover;
+}
+.Plater2 {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6)),
+    url("./assets/plater2.png");
+  background-size: cover;
+}
+.Plater3 {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6)),
+    url("./assets/plater3.png");
+  background-size: cover;
+}
+.Plater4 {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6)),
+    url("./assets/plater4.png");
+  background-size: cover;
+}
+.Plater5 {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6)),
+    url("./assets/plater5.png");
+  background-size: cover;
+}
+.Drinks {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6)),
+    url("./assets/drinks.jpg");
+  background-size: cover;
+}
